@@ -8,6 +8,8 @@ description: Survey methodology, social data science, missing and synthetic data
 
 **Assistant Research Professor · Joint Program in Survey Methodology, University of Maryland**
 
+**Junior Member · Munich Center for Machine Learning**
+
 I am a social science methodologist working at the intersection of survey methodology, statistics, and computational social science. My research asks how we can measure social phenomena validly when data are incomplete, confidential, or increasingly generated or processed by AI. I work on three connected strands:
 
 - **Missing and synthetic data** – multiple imputation in complex survey and harmonized data, synthetic data for privacy and data access.
